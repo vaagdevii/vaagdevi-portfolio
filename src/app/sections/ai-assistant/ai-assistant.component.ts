@@ -65,11 +65,11 @@ Ask me anything about Vaagdevi's:
     this.loading = true;
 
     this.http.post<any>(
-      'http://localhost:5000/api/ai/chat',
-      {
-        message: question
-      }
-    )
+  'https://vaagdevi-portfolio-backend.onrender.com/api/ai/chat',
+  {
+    message: question
+  }
+)
     .subscribe({
 
       next: (res) => {
