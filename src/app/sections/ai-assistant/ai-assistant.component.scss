@@ -1,0 +1,420 @@
+.ai-chat {
+
+  padding: 50px 5% 100px;
+}
+
+/* HEADER */
+
+.section-header {
+
+  text-align: center;
+
+  margin-bottom: 60px;
+}
+
+.section-badge {
+
+  display: inline-block;
+
+  padding: 12px 22px;
+
+  border-radius: 999px;
+
+  background: rgba(
+    217,
+    70,
+    239,
+    0.08
+  );
+
+  border: 1px solid rgba(
+    217,
+    70,
+    239,
+    0.25
+  );
+
+  color: #f0abfc;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+}
+
+.section-header h2 {
+
+  margin-top: 25px;
+
+  font-size: 72px;
+
+  font-weight: 900;
+
+  color: white;
+
+  line-height: 1.1;
+}
+
+.section-header p {
+
+  margin-top: 18px;
+
+  font-size: 22px;
+
+  color: #94a3b8;
+
+  max-width: 850px;
+
+  margin-inline: auto;
+
+  line-height: 1.8;
+}
+
+/* CHAT CARD */
+
+.chat-container {
+
+  max-width: 1100px;
+
+  margin: auto;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.03
+  );
+
+  border: 1px solid rgba(
+    217,
+    70,
+    239,
+    0.15
+  );
+
+  border-radius: 35px;
+
+  padding: 35px;
+
+  backdrop-filter: blur(20px);
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.chat-container::before {
+
+  content: '';
+
+  position: absolute;
+
+  width: 250px;
+
+  height: 250px;
+
+  top: -120px;
+
+  right: -120px;
+
+  border-radius: 50%;
+
+  background: rgba(
+    217,
+    70,
+    239,
+    0.08
+  );
+
+  filter: blur(80px);
+}
+
+/* MESSAGES */
+
+.messages {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 18px;
+
+  min-height: 420px;
+
+  max-height: 600px;
+
+  overflow-y: auto;
+
+  padding-right: 8px;
+}
+
+/* USER MESSAGE */
+
+.user {
+
+  align-self: flex-end;
+
+  max-width: 70%;
+
+  padding: 16px 22px;
+
+  border-radius:
+    22px 22px 6px 22px;
+
+  background: linear-gradient(
+    135deg,
+    #c026d3,
+    #e879f9
+  );
+
+  color: white;
+
+  font-size: 16px;
+
+  line-height: 1.8;
+
+  font-weight: 500;
+}
+
+/* BOT MESSAGE */
+
+.bot {
+
+  align-self: flex-start;
+
+  max-width: 75%;
+
+  padding: 18px 22px;
+
+  border-radius:
+    22px 22px 22px 6px;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.04
+  );
+
+  border: 1px solid rgba(
+    217,
+    70,
+    239,
+    0.15
+  );
+
+  color: #e2e8f0;
+
+  font-size: 16px;
+
+  line-height: 1.9;
+}
+
+/* TYPING */
+
+.typing {
+
+  color: #f0abfc;
+
+  font-style: italic;
+
+  animation:
+    pulse 1.2s infinite;
+}
+
+@keyframes pulse {
+
+  0% {
+    opacity: .4;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: .4;
+  }
+}
+
+/* SUGGESTIONS */
+
+.suggestions {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 12px;
+
+  margin-top: 30px;
+
+  margin-bottom: 25px;
+}
+
+.suggestions button {
+
+  border: none;
+
+  cursor: pointer;
+
+  padding: 12px 18px;
+
+  border-radius: 14px;
+
+  background: rgba(
+    217,
+    70,
+    239,
+    0.08
+  );
+
+  border: 1px solid rgba(
+    217,
+    70,
+    239,
+    0.18
+  );
+
+  color: white;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  transition: .3s;
+}
+
+.suggestions button:hover {
+
+  background: rgba(
+    217,
+    70,
+    239,
+    0.15
+  );
+
+  transform: translateY(-3px);
+}
+
+/* INPUT AREA */
+
+.input-area {
+
+  display: flex;
+
+  gap: 14px;
+}
+
+.input-area input {
+
+  flex: 1;
+
+  height: 60px;
+
+  border: none;
+
+  outline: none;
+
+  padding: 0 20px;
+
+  border-radius: 16px;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.04
+  );
+
+  border: 1px solid rgba(
+    217,
+    70,
+    239,
+    0.15
+  );
+
+  color: white;
+
+  font-size: 16px;
+}
+
+.input-area input::placeholder {
+
+  color: #94a3b8;
+}
+
+.input-area button {
+
+  border: none;
+
+  cursor: pointer;
+
+  min-width: 130px;
+
+  border-radius: 16px;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #c026d3,
+    #e879f9
+  );
+
+  transition: .3s;
+}
+
+.input-area button:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 0 25px rgba(
+      217,
+      70,
+      239,
+      0.25
+    );
+}
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+  .section-header h2 {
+
+    font-size: 48px;
+  }
+
+  .section-header p {
+
+    font-size: 18px;
+  }
+
+  .chat-container {
+
+    padding: 24px;
+  }
+
+  .user,
+  .bot {
+
+    max-width: 90%;
+  }
+
+  .input-area {
+
+    flex-direction: column;
+  }
+
+  .input-area button {
+
+    height: 55px;
+  }
+}

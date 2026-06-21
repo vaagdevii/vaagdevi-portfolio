@@ -1,0 +1,107 @@
+<section
+  id="ai-assistant"
+  class="ai-chat"
+>
+
+  <div class="section-header">
+
+    <div class="section-badge">
+      ASK vAI
+    </div>
+
+    <h2>
+      Talk With My AI Assistant
+    </h2>
+
+    <p>
+
+      Ask anything about my projects,
+      experience, skills, education,
+      internships and technical expertise.
+
+    </p>
+
+  </div>
+
+  <div class="chat-container">
+
+    <div class="messages">
+
+      <div
+        *ngFor="let msg of messages"
+        [ngClass]="msg.sender"
+      >
+
+        {{ msg.text }}
+
+      </div>
+
+      <div
+        *ngIf="loading"
+        class="bot typing"
+      >
+
+        vAI is typing...
+
+      </div>
+
+    </div>
+
+    <div class="suggestions">
+
+      <button
+        (click)="sendSuggestion('Tell me about Vaagdevi')"
+      >
+        About Vaagdevi
+      </button>
+
+      <button
+        (click)="sendSuggestion('What projects has she built?')"
+      >
+        Projects
+      </button>
+
+      <button
+        (click)="sendSuggestion('Tell me about CompanyGPT')"
+      >
+        CompanyGPT
+      </button>
+
+      <button
+        (click)="sendSuggestion('What technologies does she know?')"
+      >
+        Tech Stack
+      </button>
+
+      <button
+        (click)="sendSuggestion('Tell me about AutomatePro')"
+      >
+        AutomatePro
+      </button>
+
+    </div>
+
+    <div class="input-area">
+
+      <input
+
+        [(ngModel)]="userMessage"
+
+        placeholder="Ask vAI anything..."
+
+        (keyup.enter)="sendMessage()"
+      >
+
+      <button
+        (click)="sendMessage()"
+      >
+
+        Send
+
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
